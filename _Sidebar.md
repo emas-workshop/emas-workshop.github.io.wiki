@@ -1,0 +1,15 @@
+**EMAS website maintenance**
+
+- [Home](Home)
+- [Quick reference](Home#quick-reference)
+- [Latest edition behaviour](Home#is-the-latest-edition-updated-automatically)
+- [Steering committee](Home#add-or-update-steering-committee-members)
+- [New workshops](Home#add-a-workshop)
+- [Proceedings](Home#add-proceedings-or-other-publications)
+- [Resources](Home#update-resources)
+- [Wording and appearance](Home#change-page-wording-navigation-or-appearance)
+- [JSON editing](Home#json-editing-rules)
+- [Local testing](Home#test-locally)
+- [Publishing](Home#publish-an-update)
+- [Troubleshooting](Home#troubleshooting)
+- [Maintaining this wiki](Home#maintain-this-wiki)
